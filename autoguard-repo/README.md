@@ -99,5 +99,5 @@ Quick summary:
 
 ## Author
 
-Built by [Your Name] as a portfolio project demonstrating AWS automation, IAM security design,
+Built by Gaurav Singh Gehlod as a portfolio project demonstrating AWS automation, IAM security design,
 and cost/DR governance thinking.
